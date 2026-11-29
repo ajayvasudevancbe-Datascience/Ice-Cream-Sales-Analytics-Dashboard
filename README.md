@@ -28,7 +28,7 @@ The project uses **Python, Excel, SQL, and Power BI** to transform raw sales dat
 | 📈 Power BI | Dashboard & Visualization |
 | 📐 DAX | KPI & Measure Calculations |
 
-## 🔄 Project Workflow
+
 
 ## 🔄 Project Workflow
 
