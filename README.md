@@ -30,55 +30,23 @@ The project uses **Python, Excel, SQL, and Power BI** to transform raw sales dat
 
 ## 🔄 Project Workflow
 
+## 🔄 Project Workflow
+
 ```mermaid
 flowchart TD
-    A(["🍦 Raw Sales Data"])
+    A(["🍦 Raw Sales Data"]) --> B["1. Data Cleaning"]
+    B --> C["2. Python & Pandas"]
+    C --> D["3. Exploratory Data Analysis"]
+    D --> E["4. Excel Analysis"]
+    E --> F["5. SQL Analysis"]
+    F --> G["6. Power Query"]
+    G --> H["7. Data Modeling"]
+    H --> I["8. DAX Measures"]
+    I --> J["9. Power BI Dashboard"]
+    J --> K["10. Interactive Visualizations"]
+    K --> L(["💡 Business Insights"])
+```
 
-    subgraph P1["PHASE 1 — DATA PREPARATION"]
-        direction LR
-        B["🧹 Data Cleaning"]
-        C["🐍 Python & Pandas"]
-        B --> C
-    end
-
-    subgraph P2["PHASE 2 — DATA ANALYSIS"]
-        direction LR
-        D["🔍 Exploratory Data Analysis"]
-        E["📗 Excel Analysis"]
-        F["🗄️ SQL Analysis"]
-        D --> E --> F
-    end
-
-    subgraph P3["PHASE 3 — DATA TRANSFORMATION"]
-        direction LR
-        G["⚙️ Power Query"]
-        H["🔗 Data Modeling"]
-        I["📐 DAX Measures"]
-        G --> H --> I
-    end
-
-    subgraph P4["PHASE 4 — DASHBOARD DEVELOPMENT"]
-        direction LR
-        J["📊 Power BI Dashboard"]
-        K["📈 Interactive Visualizations"]
-        L(["💡 Business Insights"])
-        J --> K --> L
-    end
-
-    A --> B
-    C --> D
-    F --> G
-    I --> J
-
-    classDef start fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px
-    classDef process fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:1.5px
-    classDef analysis fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:1.5px
-    classDef finish fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px
-
-    class A start
-    class B,C,G,H,I process
-    class D,E,F,J,K analysis
-    class L finish
 ```
 
 ## 📊 Dashboard Features
