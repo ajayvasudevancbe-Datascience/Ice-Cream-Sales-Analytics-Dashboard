@@ -30,21 +30,46 @@ The project uses **Python, Excel, SQL, and Power BI** to transform raw sales dat
 
 
 
+
+
+
 ## 🔄 Project Workflow
 
-```mermaid
-flowchart TD
-    A(["🍦 Raw Sales Data"]) --> B["1. Data Cleaning"]
-    B --> C["2. Python & Pandas"]
-    C --> D["3. Exploratory Data Analysis"]
-    D --> E["4. Excel Analysis"]
-    E --> F["5. SQL Analysis"]
-    F --> G["6. Power Query"]
-    G --> H["7. Data Modeling"]
-    H --> I["8. DAX Measures"]
-    I --> J["9. Power BI Dashboard"]
-    J --> K["10. Interactive Visualizations"]
-    K --> L(["💡 Business Insights"])
+```text
+          🍦 RAW SALES DATA
+                 |
+                 ▼
+          1. DATA CLEANING
+                 |
+                 ▼
+          2. PYTHON & PANDAS
+                 |
+                 ▼
+     3. EXPLORATORY DATA ANALYSIS
+                 |
+                 ▼
+          4. EXCEL ANALYSIS
+                 |
+                 ▼
+           5. SQL ANALYSIS
+                 |
+                 ▼
+           6. POWER QUERY
+                 |
+                 ▼
+          7. DATA MODELING
+                 |
+                 ▼
+           8. DAX MEASURES
+                 |
+                 ▼
+       9. POWER BI DASHBOARD
+                 |
+                 ▼
+    10. INTERACTIVE VISUALIZATIONS
+                 |
+                 ▼
+          💡 BUSINESS INSIGHTS
 ```
 
 
