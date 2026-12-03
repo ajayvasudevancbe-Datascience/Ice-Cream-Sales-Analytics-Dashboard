@@ -1,115 +1,127 @@
 # 🍦 Ice Cream Sales Analytics Dashboard
 
 <p align="center">
-  <strong>Turning ice cream sales data into clear, actionable business insights.</strong>
+  <strong>Exploratory sales analysis and interactive business intelligence for an ice cream retail dataset.</strong>
 </p>
 
-## 📌 Project Overview
+## Project Overview
 
-The **Ice Cream Sales Analytics Dashboard** is an end-to-end business intelligence project designed to explore sales performance, revenue and profit patterns, product performance, and store or location trends.
+This project analyzes an ice cream retail sales dataset to understand revenue, profit, product and flavor performance, customer segments, regional sales, and monthly trends. It combines Python-based exploratory data analysis, SQL querying, and a Power BI dashboard workflow.
 
-The project workflow combines data preparation and analysis with an interactive **Power BI** dashboard. Python, Pandas, Excel, SQL, Power Query, and DAX are used across the analytical process.
+## Dataset
 
-## 🎯 Business Objectives
+- **File:** [Ice_Cream_Sales_Dataset.xlsx](Ice_Cream_Sales_Dataset.xlsx)
+- **Size:** 1,000 transaction records
+- **Columns:** 16
+- **Date coverage:** January–December 2025
+- **Key fields:** Order ID, order date, city, store, customer type, age group, flavor, category, promotion, payment mode, quantity, unit price, sales, cost, and profit.
 
-- Monitor overall sales performance using key performance indicators (KPIs).
-- Understand revenue and profit trends over time.
-- Identify high- and low-performing products or categories.
-- Compare sales performance across stores or locations.
-- Explore patterns that can support inventory, product, and business decisions.
+## Tools & Technologies
 
-## 🛠️ Tools & Technologies
-
-| Technology | Role in the project |
+| Tool | Purpose |
 |---|---|
-| Python | Exploratory data analysis and data preparation |
-| Pandas | Data cleaning and transformation |
-| Microsoft Excel | Data inspection and preparation |
-| SQL | Data querying and analytical summaries |
-| Power Query | Data transformation in Power BI |
-| DAX | Measures and KPI calculations |
-| Power BI | Interactive dashboard and visual analytics |
+| Python, Pandas, NumPy | Data loading, validation, feature engineering, and analysis |
+| Matplotlib, Seaborn | Exploratory data visualizations |
+| Excel | Source dataset |
+| MySQL | Business queries and aggregations |
+| Power Query | Power BI data preparation |
+| DAX | KPI calculations |
+| Power BI | Interactive business dashboard |
 
-## 🔄 Project Workflow
+## Repository Structure
 
 ```text
-Raw Sales Data
-     │
-     ▼
-Data Inspection & Cleaning
-     │
-     ▼
-Python / Pandas Analysis
-     │
-     ▼
-Exploratory Data Analysis
-     │
-     ▼
-Excel & SQL Analysis
-     │
-     ▼
-Power Query Transformation
-     │
-     ▼
-Data Modeling
-     │
-     ▼
-DAX Measures & KPIs
-     │
-     ▼
-Power BI Dashboard
-     │
-     ▼
-Business Insights
+Ice-Cream-Sales-Analytics-Dashboard/
+├── Ice_Cream_Sales_Dataset.xlsx
+├── Python/
+│   └── Ice_Cream_Sales_Data_Analysis.ipynb
+├── SQL/
+│   └── ICE CREAM DB.sql
+├── Power BI/
+│   ├── Ice Cream_sales_dashboard (1).pbix
+│   └── Ice Cream sales dashboard
+└── README.md
 ```
 
-## 📊 Dashboard & Analysis Areas
+## Workflow
 
-The dashboard is designed around these business questions:
+```text
+Excel Dataset
+     |
+     v
+Data Loading & Validation
+     |
+     v
+Python EDA & Feature Engineering
+     |
+     +------> SQL Analysis
+     |
+     v
+Power Query & Data Modeling
+     |
+     v
+DAX Measures & KPIs
+     |
+     v
+Power BI Dashboard
+     |
+     v
+Business Findings & Recommendations
+```
 
-| Analysis area | Business question |
-|---|---|
-| Sales performance | How are sales performing overall? |
-| Revenue & profit | How do revenue and profit change over time? |
-| Product performance | Which products or categories contribute most to sales? |
-| Time trends | What patterns appear across days, months, or other available periods? |
-| Store / location | How does performance vary by store or location? |
-| KPIs | What measures provide a quick view of business performance? |
+## Key Findings
 
-*The exact visuals and metrics depend on the fields available in the project dataset.*
+The following figures are calculated from the current 1,000-row dataset and should be reproducible from the Python notebook:
 
-## 💡 Expected Business Value
+| Metric | Result |
+|---|---:|
+| Total revenue (Sales) | ₹32,824.20 |
+| Total cost | ₹18,904.83 |
+| Total profit | ₹13,919.37 |
+| Overall profit margin | 42.41% |
+| Average transaction sales | ₹32.82 |
+| Highest-revenue category | Cup — ₹9,384.67 |
+| Highest-revenue flavor | Black Currant — ₹4,847.72 |
+| Highest-revenue city | Salem — ₹7,741.16 |
+| Highest-sales month | March — ₹3,544.09 |
 
-- Makes sales information easier to explore in one place.
-- Helps identify product and location performance patterns.
-- Supports monitoring of business KPIs.
-- Turns raw data into visual summaries that are easier to communicate.
-- Provides a foundation for data-driven business decisions.
+*These are descriptive results from the supplied dataset, not forecasts or claims about the wider ice cream market.*
 
-## 🚀 How to Explore This Project
+## How to Run the Python Analysis
 
-1. Open the repository and review the project files.
-2. Check the dataset and analysis files included in the repository.
-3. Open the Power BI report in Power BI Desktop, if the `.pbix` file is included.
-4. Use the available filters and visuals to explore sales patterns.
+1. Clone or download this repository.
+2. Install the required packages:
 
-## 🔧 Future Improvements
+   ```bash
+   pip install pandas numpy matplotlib seaborn openpyxl jupyter
+   ```
 
-- Add a clear data dictionary and dataset source.
-- Include dashboard screenshots and the Power BI report file.
-- Document the exact KPI definitions and DAX measures.
-- Add reproducible Python or SQL analysis scripts.
-- Add validation checks and a concise findings section with measured results.
+3. Open `Python/Ice_Cream_Sales_Data_Analysis.ipynb` in Jupyter or Google Colab.
+4. Run the notebook cells from top to bottom. The notebook looks for the workbook in the repository and can also load it from the public repository URL.
 
-## 👤 Author
+## SQL Analysis
+
+The SQL script defines a MySQL table matching the workbook's 16 columns and includes business analysis queries. To populate the table, export the Excel workbook to CSV and follow the import instructions in `SQL/ICE CREAM DB.sql`.
+
+## Power BI
+
+Open the `.pbix` file in Power BI Desktop to explore the dashboard. The report file is included in the `Power BI/` folder.
+
+## Limitations & Next Improvements
+
+- Add dashboard screenshots so visitors can preview the report without opening Power BI Desktop.
+- Document the exact DAX measures and dashboard filters used.
+- Verify that the Power BI report uses the same 1,000-row workbook as the Python analysis.
+- Add a reproducible SQL import/export walkthrough.
+- Add a data dictionary and dataset provenance/licensing details.
+
+## Author
 
 **Ajay Vasudevan**  
 B.Sc. Data Science | Aspiring Data Analyst & Data Science Professional
 
-- GitHub: [ajayvasudevancbe-Datascience](https://github.com/ajayvasudevancbe-Datascience)
+[GitHub Profile](https://github.com/ajayvasudevancbe-Datascience)
 
 ---
 
-<p align="center">
-  <em>Data analysis • Business intelligence • Power BI</em>
-</p>
+*Python • SQL • Power BI • Business Intelligence*
